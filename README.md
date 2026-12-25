@@ -1,6 +1,6 @@
 ## Hi, I'm Mehmet Efe Çelik (Mekace)
 
-I build **desktop applications**, **local-first AI tools**, and **creative/graphics software** with Python, Qt (PySide6), and modern web technologies.
+I build **desktop applications** and **creative/graphics software** with Python, Qt (PySide6), and modern web technologies.
 
 ---
 
