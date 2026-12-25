@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Mehmet Efe Çelik — Mekace" width="100%" />
+  <img src="./assets/banner.png" alt="Mehmet Efe Çelik — Mekace" width="100%" />
 </div>
 
 <br />
